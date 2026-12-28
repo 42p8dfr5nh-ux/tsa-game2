@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://rnw6vjamikjk"]
+
+[ext_resource type="Script" uid="uid://ci7i7s0mwrvum" path="res://interactable.gd" id="1_wh154"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7ybm3"]
+radius = 192.0
+
+[node name="Interactable" type="Node2D" unique_id=1831726998]
+script = ExtResource("1_wh154")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1495476059]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=389841213]
+shape = SubResource("CircleShape2D_7ybm3")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

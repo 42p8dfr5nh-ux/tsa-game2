@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://blm4wo3s5vd04"]
+
+[ext_resource type="Script" uid="uid://c6llrvv6rvagk" path="res://interaction_manager.gd" id="1_6yrmf"]
+
+[node name="InteractionManager" type="Node2D" unique_id=1185576923]
+script = ExtResource("1_6yrmf")
+
+[node name="Label" type="Label" parent="." unique_id=1616384598]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "E"
